@@ -104,7 +104,7 @@ def cart():
     
     # Pricing
     tax_rate = 0.18
-    shipping_cost = 4.99
+    shipping_cost = 199
 
     # Food calculations
     food_subtotal = sum(item['price'] * item['quantity'] for item in food_items)
@@ -208,7 +208,7 @@ def create_checkout_session():
             subtotal += int(product['price']*100) * quantity
             line_items.append({
                 'price_data': {
-                    'currency': "usd",
+                    'currency': "inr",
                     'product_data': {
                         'name': product['name'],
                         'images': [product['image']],
@@ -227,7 +227,7 @@ def create_checkout_session():
 
     line_items.append({
         'price_data': {
-            'currency': 'usd',
+            'currency': 'inr',
             'product_data': {
                 'name': 'GST (18%)'
             },
@@ -238,11 +238,11 @@ def create_checkout_session():
 
     line_items.append({
         'price_data': {
-            'currency': 'usd',
+            'currency': 'inr',
             'product_data': {
                 'name': 'Shipping'
             },
-            'unit_amount': 499  # ₹5
+            'unit_amount': 19900  # ₹199
         },
         'quantity': 1,
     })
@@ -277,5 +277,5 @@ def lineup():
     return render_template('lineup.html')
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
-    # app.run(debug=True, port=5000)
+    # app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
+    app.run(debug=True, port=5000)
