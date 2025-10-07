@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Origins{% endblock %}
+
+{% block content %}
+<style>
+.text-gradient {
+    background: linear-gradient(to right, #a90202, #ffffff, #000000);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+</style>
+
+<main class="flex flex-col gap-8 mt-16 mx-12 items-center text-gray-300">
+
+  <!-- Origin Story Section -->
+  <section class="flex gap-4 w-full justify-between items-start max-w-[80rem] flex-col md:flex-row">
+    <div class="flex items-center" data-aos="fade-up-right">
+      <h1 class="font-black text-7xl text-gradient">            
+        From Silence to Signal
+      </h1>
+      <ion-icon name="arrow-forward-outline" class="text-7xl mt-2 text-red-600"></ion-icon>
+    </div>
+
+    <div class="w-full md:w-3/5 text-lg mt-4" data-aos="fade-up-left">
+      <p class="font-semibold mb-4 text-red-600">
+        What began as whispers across a censored network evolved into a living digital pulse.
+      </p>
+      <p>
+        The Veil Net was born from the ashes of suppressed creativity — a coded rebellion hidden in plain sight. 
+        When the state silenced words, we answered with <span class="font-semibold">design, pattern, and distortion</span>. 
+        This isn’t a movement. It’s a memory — reborn through the language of creation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="flex gap-4 mt-16 w-full justify-between items-start max-w-[80rem] flex-col md:flex-row-reverse">
+    <div class="flex items-center gap-4" data-aos="fade-down-right" data-aos-delay="300">
+      <ion-icon name="flame-outline" class="text-8xl text-red-600"></ion-icon>
+      <h1 class="font-black text-7xl text-gradient">
+        The Vision
+      </h1>
+    </div>
+
+    <div class="w-full md:w-3/5 text-lg mt-4" data-aos="fade-down-left" data-aos-delay="300">
+      <p class="font-semibold mb-4">
+        The Veil  Vision isn’t about breaking systems — it’s about rewriting them. 
+        Every image, sound, and motion becomes an act of remembrance in a world that forgets too easily.
+      </p>
+      <p>
+        We channel noise into form, chaos into order, and silence into meaning. 
+        The platform exists where creativity and defiance collide — a frontier where <span class="italic">imagination survives surveillance</span>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="w-full px-4 py-16 bg-black flex flex-col items-center md:flex-row max-w-[80rem] mx-auto gap-12 md:gap-20 mt-12">
+    <div class="flex flex-col items-start md:w-2/5" data-aos="flip-up" data-aos-delay="500">
+      <h2 class="text-7xl font-extrabold text-gradient">
+        The Veil Philosophy
+        <ion-icon name="bonfire-outline" class="text-6xl text-red-600 mt-2"></ion-icon>
+      </h2>
+    </div>
+
+    <div class="md:w-3/5 text-lg space-y-6" data-aos="flip-down" data-aos-delay="500">
+      <p class="font-semibold mb-4 text-red-200">
+        Our mission is to transform data into emotion — and emotion into design. We don’t create for applause; 
+        we create for survival.
+      </p>
+      <p>
+        Each glitch, line, and hue carries meaning. It’s how we remember what’s been erased — and how we remind the system 
+        that creativity cannot be deleted. This is not resistance. This is <span class="italic text-red-300">persistence through art</span>.
+      </p>
+      <p class="italic text-red-300">
+        “Every frame a firewall. Every note a heartbeat.”
+      </p>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+ <section class="flex flex-col gap-24 items-center max-w-[80rem] mb-32 text-[#fdfcf7]">
+  <h1 class="font-black text-7xl bg-gradient-to-r from-red-300 to-red-600 text-transparent bg-clip-text" data-aos="fade-down-right" data-aos-duration="300">
+    System Stats
+  </h1>
+
+  <div class="flex flex-col md:flex-row gap-8 pt-24 justify-between border-t-8 border-blue-500 rounded-lg items-center" data-aos="fade-down-left" data-aos-duration="300">
+    <h1 class="font-extrabold text-7xl text-red-600">2087</h1>
+    <p class="w-3/5 text-red-600">The year the first encrypted fragment of Veil  code appeared — hidden within an abandoned data vault.</p>
+  </div>
+
+  <div class="flex flex-col md:flex-row gap-8 pt-24 justify-between border-t-8 border-blue-500 rounded-lg items-center" data-aos="fade-down-right" data-aos-duration="300">
+    <h1 class="font-extrabold text-7xl text-white">47 Nodes</h1>
+    <p class="w-3/5">Active Veil  cells — scattered across digital wastelands, keeping art alive through encrypted transmissions.</p>
+  </div>
+
+  <div class="flex flex-col md:flex-row gap-8 pt-24 justify-between border-t-8 border-blue-500 rounded-lg items-center" data-aos="fade-down-left" data-aos-duration="300">
+    <h1 class="font-extrabold text-7xl text-green-400">∞</h1>
+    <p class="w-3/5 text-green-400">Countless creators connected through light, sound, and silence — proving that imagination has no expiry date.</p>
+  </div>
+</section>
+
+</main>
+{% endblock %}
