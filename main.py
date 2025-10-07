@@ -255,6 +255,7 @@ def create_checkout_session():
             payment_method_types=['card'],
             line_items=line_items,
             mode='payment',
+            billing_address_collection='required',
             success_url=url_for('checkout_success', _external=True),
             cancel_url=url_for('checkout_cancel', _external=True),
         )
